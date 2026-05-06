@@ -1,0 +1,136 @@
+.contact-us-container {
+  max-width: 800px;
+  margin: 5rem auto 2rem;
+  padding: 2rem 4rem;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+h1 {
+  font-family: "Lucida Sans";
+}
+.contact-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form div {
+  margin-bottom: 15px;
+  font-family: sans-serif;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+.contact-form button {
+  padding: 10px 15px;
+  background-color: #06479b;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 2rem;
+}
+
+.contact-form button:hover {
+  background-color: #c99a2e;
+}
+
+.ContactInfo {
+  font-family: sans-serif;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin: 2rem 0;
+  text-align: center;
+  flex-wrap: wrap;
+}
+
+.office-loc,
+.tel-contact,
+.email-contact {
+  flex: 1rem;
+  min-width: 200px;
+}
+
+.office-loc a,
+.email-contact a {
+  color: black;
+  text-decoration: none;
+}
+
+.office-loc a:hover,
+.email-contact a:hover,
+.phoneNumber:hover {
+  color: blueviolet;
+}
+
+.map-location {
+  padding: 0 6rem;
+  margin-bottom: 2rem;
+}
+
+.contactUs_header {
+  text-align: center;
+  padding: 0 1rem;
+}
+
+.Shikhaa_Cont_logo {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.Shikhaa_Cont_logo img {
+  width: 16rem;
+  height: auto;
+}
+
+/* Tablet */
+@media (max-width: 850px) {
+  .contact-us-container {
+    margin: 5rem 1rem 2rem;
+    padding: 1.5rem;
+  }
+
+  .ContactInfo {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .map-location {
+    padding: 0 1rem;
+    margin-bottom: 1rem;
+  }
+
+  .Shikhaa_Cont_logo img {
+    width: 12rem;
+  }
+}
+
+/* Mobile */
+@media (max-width: 400px) {
+  .contact-us-container {
+    margin: 4rem 0.5rem 1rem;
+    padding: 1rem;
+  }
+
+  .contact-form input,
+  .contact-form textarea {
+    padding: 8px;
+  }
+
+  .contact-form button {
+    width: 100%;
+    padding: 12px;
+  }
+
+  .Shikhaa_Cont_logo img {
+    width: 10rem;
+  }
+}
